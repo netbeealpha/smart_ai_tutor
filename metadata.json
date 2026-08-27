@@ -1,0 +1,6 @@
+{
+  "name": "EduGenius AI",
+  "description": "Next-Gen AI Learning Platform with Interactive Study Hub, Smart MCQ Quiz Generator, 24/7 AI Chat Tutor, and Google AI Studio Gemini integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
